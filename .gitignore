@@ -1,10 +1,12 @@
-#datos originales
-datos/minipuzzles_historial_compras.csv
-datos/minupizzles_eventos_retos.csv
-datos/minupizzles_eventos_juego.csv
-datos/minupizzles_eventos_compra.csv
-datos/minupizzles_eventos_anuncios.csv
+# Ignorar todos los datos CSV
+datos/*.csv
+datos/limpios/*.csv
 
-#entornos virtuales
+# Ignorar entornos virtuales
 .venv/
 venv/
+
+# Ignorar archivos temporales de Python
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
