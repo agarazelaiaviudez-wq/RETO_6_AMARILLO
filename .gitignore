@@ -1,6 +1,7 @@
 # Ignorar todos los datos CSV
 datos/*.csv
 datos/limpios/*.csv
+datos/modelado/*.csv
 
 # Ignorar entornos virtuales
 .venv/
